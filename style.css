@@ -63,8 +63,8 @@ body {
 
 /* Стили баннера */
 .banner {
-    background: #97a547 ; /* фон */
-    color: white;
+    background: #ff00c8ef ; /* фон */
+    color: rgb(38, 202, 134);
     padding: 4rem 0;
     text-align: center; /* выравнивание текста по центру */
     margin: 2rem 0;
@@ -77,8 +77,8 @@ body {
 }
 
 .btn {
-    background-color: #e74c3c;
-    color: white;
+    background-color: #d9f53d;
+    color: rgb(189, 186, 37);
     border: none;
     padding: 12px 30px;
     font-size: 1.1rem;
